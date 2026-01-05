@@ -36,7 +36,7 @@ local function SendNotification(title, text, duration)
             Title = title,
             Text = text,
             Duration = duration or 5,
-            Icon = "rbxassetid://111416780887356"
+            Icon = "rbxassetid://108756263540992"
         })
     end)
 end
